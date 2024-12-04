@@ -94,3 +94,102 @@ Acción del sistema | WFS_ | Acepta un objeto de flujo de trabajo y devuelve un 
 En el evento creado | CFM_ | Se inicia cuando se crea una tarea de usuario y acepta un objeto de flujo de trabajo.
 
 ## 4.5. Microflujos de validación
+
+
+# 5. Flujos de trabajo
+Las pautas a continuación pueden ayudarlo a elegir un nombre breve pero significativo para su flujo de trabajo:
+
+El nombre coincide con el nombre de la entidad de contexto
+
+El nombre se compone de un sustantivo + verbo (por ejemplo, EmployeeOnboarding )
+
+El nombre refleja de qué se trata el proceso, cuál es el objetivo del proceso.
+
+# 6. Otros tipos de documentos
+## 6.1. Diseños y fragmentos
+Los diseños y fragmentos deben identificarse con prefijos.
+#### Document Type | Prefix
+Diseño para web responsive | Responsive_
+
+Diseño para tableta (web) | Tablet_
+
+Diseño para teléfono (web) | Phone_
+
+Diseño para teléfono nativo | NativePhone_
+
+Diseño para ventana emergente | Popup_
+
+Diseño específico del Atlas | Atlas_
+
+Retazo| SNIP_
+
+## 6.2. Enumeraciones
+[Las enumeraciones](https://docs.mendix.com/refguide/enumerations/) deben identificarse con un prefijo. El nombre de la enumeración debe reflejar su contexto comercial, por ejemplo, ENUM_ShippingStatus.
+
+#### Document Type | Prefix
+Enumeration | ENUM_
+
+##6.3. Pages
+Las páginas utilizan un sufijo para indicar su uso.
+
+Las páginas que muestran una descripción general de una sola entidad deben tener el **sufijo** _Overview .
+
+Las páginas que sirven para crear, editar o ver datos de entidades, y que no son parte de un proceso, deben tener el sufijo **_New**, **_Edit**, **_NewEdit** o **_View**.
+
+Las páginas que se utilizan para realizar una selección de un objeto tienen un sufijo _Select, mientras que las páginas de selección de múltiples objetos deben tener el sufijo **_MultiSelect**.
+
+Las páginas que se utilizan como páginas de información sobre herramientas deben tener el sufijo **_Tooltip**.
+
+Las páginas que se llaman cuando se ejecuta una tarea de usuario en un flujo de trabajo tienen el sufijo _Workflow . Hay una página de tarea por tarea de usuario. Estas páginas siempre tienen una vista de datos WorkflowUserTask y son específicas para ejecutar tareas de flujo de trabajo.
+
+
+#### Propósito de la página | Sufijo
+Listar objetos de un único tipo de entidad | _Overview
+Crear un objeto | _New
+
+Actualizar un objeto | _Edit
+
+Crear o actualizar un objeto | _NewEdit
+
+Ver un objeto (solo lectura) | _View
+
+Seleccione un solo objeto | _Select
+
+Seleccionar varios objetos | _MultiSelect
+
+Información sobre herramientas | _Tooltip
+
+Interactuar con una tarea de usuario | _Workflow
+
+
+## 6.4. Documentos de integración
+Los documentos utilizados para respaldar la integración deben tener los prefijos que se enumeran a continuación.
+
+####Tipo de documento | Prefijo
+Mapeo de importación | Inm_
+
+Mapeo de exportación | EXM_
+
+Definición de esquema XML | XSD_
+
+Estructura JSON | JSON_
+
+Enlace profundo | DL_
+
+
+## 6.5. Páginas de inicio
+Puede definir las páginas de inicio por dispositivo y función en su navegación. Los nombres de página recomendados se enumeran a continuación:
+
+#### Tipo de evento | Dispositivo | Nombre de la página
+Página de inicio predeterminada | Desktop | Home_Desktop_Default
+
+Página de inicio predeterminada | Tablet | Home_Tablet_Default
+
+Página de inicio predeterminada | Mobile | Home_Phone_Default
+
+Página de inicio basada en roles | Desktop | Home_Desktop_{User role}
+
+Página de inicio basada en roles | Tablet | Home_Tablet_{User role}
+
+Página de inicio basada en roles | Mobile | Home_Phone_{User role}
+
